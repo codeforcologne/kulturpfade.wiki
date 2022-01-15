@@ -1,0 +1,2 @@
+* [Erlebnispfad Dünnwald - ksta](https://www.ksta.de/erlebnispfad-wandern-zu-historischen-orten-10205386)
+* [RegioGrün Erlebnisrouten](https://www.regio-gruen.de/regiogruen-erleben/regiogruen-erlebnisrouten/index.html)
