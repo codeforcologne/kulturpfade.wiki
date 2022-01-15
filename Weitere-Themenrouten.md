@@ -1,2 +1,6 @@
 * [Erlebnispfad Dünnwald - ksta](https://www.ksta.de/erlebnispfad-wandern-zu-historischen-orten-10205386)
 * [RegioGrün Erlebnisrouten](https://www.regio-gruen.de/regiogruen-erleben/regiogruen-erlebnisrouten/index.html)
+* [ Erlebnisweg Rheinschiene](https://www.niederrhein.de/component/k2/erlebnisweg-rheinschiene)
+* [Grüngürtel Rundweg (mit App)](https://www.koelner-gruen.de/mein-gruenguertel-rundweg.aspx)
+* [Lern-, Erlebnis- und Aktivpfaden (mit App)](https://geographie.uni-koeln.de/oeffentlichkeit/buergerwissenschaften-auf-leaps)
+* [Zwangsarbeiterlager in Mülheim](https://www.geschichtswerkstatt-muelheim.de/orte-und-wege/historische-orte/zwangsarbeiterlager/)
