@@ -12,6 +12,7 @@
 * [Kulturpfad Porz - porzerleben](https://porzerleben.de/porz-wiki/index.php?title=Kulturpfad_Porz#Wahn_.28Tour_1.29)
 * [Kulturpfad Dünnwald - outdooractive](https://www.outdooractive.com/de/route/themenweg/region-koeln-bonn/kulturpfad-duennwald/213536980/)
 * [Kulturpfade Köln-Lindenthal](https://www.ksta.de/koeln/lindenthal/wandern-im-westen-von-koeln-sote-23536280)
+* [Kulturpfad Lindenthal - Rheingold Immobilien](https://www.rheingoldimmobilien.de/infocenter/expertentipps/kulturpfad-lindenthal-teil-1-der-osten/)
 
 ## Historie
 * [Kölner Kultur auf der Spur - taz](https://taz.de/!640242/)
