@@ -4,3 +4,4 @@
 * [Grüngürtel Rundweg (mit App)](https://www.koelner-gruen.de/mein-gruenguertel-rundweg.aspx)
 * [Lern-, Erlebnis- und Aktivpfaden (mit App)](https://geographie.uni-koeln.de/oeffentlichkeit/buergerwissenschaften-auf-leaps)
 * [Zwangsarbeiterlager in Mülheim](https://www.geschichtswerkstatt-muelheim.de/orte-und-wege/historische-orte/zwangsarbeiterlager/)
+* [KAP@wikidata](https://erinnerungshort.de/kap/)
