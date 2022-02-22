@@ -21,3 +21,6 @@
 
 ## Generelle Informationsquellen
 * [KuLaDig](https://www.kuladig.de/Objektansicht/O-79222-20131111-2)
+
+## Routing
+* [Radroutenplaner NRW](https://www.radroutenplaner.nrw.de/)
