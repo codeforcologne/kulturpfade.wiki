@@ -1,1 +1,1 @@
-Footer
+Willkommen auf den Wikiseiten des Projektes Kulturpfade in Köln.
