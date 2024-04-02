@@ -5,8 +5,11 @@ Die Kulturpfade sollten eine Landingpage haben, die die verfügbaren Kulturpfade
 * es hat eine Kopfzeile mit Burger zur Auswahl an Funktionen
 * Download und Anzeige von PDF Dateien (via [PDF.js](https://mozilla.github.io/pdf.js/))
 * Daten werden als Dateien hinterlegt
-* url-parameter müssen interpretiert werden
-* es sollen layer an- und abgewählt werden (Standard alle an)
-* es soll möglich sein eine Dokument als pdf herunterzuladen
-* es soll eine Dia-Show ermöglichen
-* Klick auf POI öffnet Infoseite (auf Smartphone ganzflächig)
+* Daten können herunter geladen werden.
+* url-parameter werden interpretiert
+* der konkrete Kulturpfad wird per url-parameter ausgewählt (z.B.: `index.html?id=12345`)
+* Es werden einzelne Layer für Sehenswürdigkeiten (POI), Routen und zusätzliche Informationen hinterlegt.
+* es sollen Layer an- und abgewählt werden (Standard alle an)
+* es soll möglich sein Dokumente als pdf herunterzuladen
+* die hinterlegten Bilder sollen in Form einer Dia-Show angezeigt werden können.
+* Klick auf POI öffnet Infoseite mit Bild und Text und Link zu weiteren Informationen
