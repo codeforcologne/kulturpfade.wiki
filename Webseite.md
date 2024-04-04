@@ -13,3 +13,11 @@ Die Kulturpfade sollten eine Landingpage haben, die die verfügbaren Kulturpfade
 * es soll möglich sein Dokumente als pdf herunterzuladen
 * die hinterlegten Bilder sollen in Form einer Dia-Show angezeigt werden können.
 * Klick auf POI öffnet Infoseite mit Bild und Text und Link zu weiteren Informationen
+
+Folgende Seiten stehen zur Verfügung
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t01
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t02
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t03
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t04
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t05
+* https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t06
