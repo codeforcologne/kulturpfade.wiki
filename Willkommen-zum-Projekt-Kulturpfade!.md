@@ -12,7 +12,7 @@ Im Bereich [Recherchen](https://github.com/codeforcologne/kulturpfade/wiki/Reche
 
 ## Webseite
 
-Zur Zeit stehen für jeden Kulturpfad eine Unterseite zur Verfügung. Die Auflistung erfolgt auf der Seite [Webseite](https://github.com/codeforcologne/kulturpfade/wiki/Webseite)
+Zur Zeit stehen für jeden Kulturpfad eine Unterseite zur Verfügung. Die Auflistung erfolgt auf der Seite [Webseite](https://github.com/codeforcologne/kulturpfade/wiki/Webseite). Hier stehen auch die Links zum Ausprobieren der Weboberfläche zur Verfügung. 
 
 ## weitere Projekte
 
