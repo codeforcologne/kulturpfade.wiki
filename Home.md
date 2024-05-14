@@ -6,6 +6,14 @@ Die Hinweistafeln sind teilweise nicht mehr auffindbar oder wurden auf Betreiben
 
 Im Rahmen eines Open Data Projektes des [OK Lab Köln](https://codefor.de/koeln/) mit Unterstützung der Stadt Köln, werden zunächst noch existierende Quellen recherchiert und eine Applikation entwickelt, die Informationen wieder zugänglich zu machen. Darüber hinaus werden die Informationen mit weiteren Informationen kombiniert.
 
+## Recherchen
+
+Im Bereich [Recherchen](https://github.com/codeforcologne/kulturpfade/wiki/Recherchen) finden sich Resourcen, die im Vorfeld für die Entwicklung interessant sind.
+
+## Webseite
+
+Zur Zeit stehen für jeden Kulturpfad eine Unterseite zur Verfügung. Die Auflistung erfolgt auf der Seite [Webseite](https://github.com/codeforcologne/kulturpfade/wiki/Webseite)
+
 ## Kontakt
 
 Wenn Dich diese Seite anspricht und Du hast Anmerkungen, dann schreib uns gerne per E-Mail an [OK Lab Köln <codeforcologne@gmail.com>](mailto:codeforcologne@gmail.com?subject=Mail%20from%20Kulturpfade). Du kannst mir gerne auch direkt schreiben an [Wolfram Eberius <eberius@gmail.com>](mailto:eberius@gmail.com?subject=Mail%20from%20Kulturpfade)
