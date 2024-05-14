@@ -24,6 +24,6 @@ Neben den Kulturpfade gibt es eine Reihe anderer Routen durch die Stadt. Ein Auf
 
 ## Kontakt
 
-Wenn Dich diese Seite anspricht und Du hast Anmerkungen, dann schreib uns gerne per E-Mail an [OK Lab Köln <codeforcologne@gmail.com>](mailto:codeforcologne@gmail.com?subject=Mail%20from%20Kulturpfade). Du kannst mir gerne auch direkt schreiben an [Wolfram Eberius <eberius@gmail.com>](mailto:eberius@gmail.com?subject=Mail%20from%20Kulturpfade)
+Wenn Dich das Projekt anspricht und Du hast Anmerkungen, dann schreib uns gerne per E-Mail an [OK Lab Köln <codeforcologne@gmail.com>](mailto:codeforcologne@gmail.com?subject=Mail%20from%20Kulturpfade). Du kannst mir gerne auch direkt schreiben an [Wolfram Eberius <eberius@gmail.com>](mailto:eberius@gmail.com?subject=Mail%20from%20Kulturpfade)
 
 Wenn Du uns vor Ort treffen möchtest, kannst Du unser nächstes Treffen auf [nächste Treffen auf meetup.com](https://www.meetup.com/de-DE/codeforcologne/) finden.
