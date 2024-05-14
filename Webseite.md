@@ -1,5 +1,11 @@
 Die Kulturpfade sollten eine Landingpage haben, die die verfügbaren Kulturpfade präsentieren und weitere Informationen vorhält. 
 
+## Anmerkung
+
+Die Landingpage ist noch nicht vorhanden. Die Webapplikation zur Darstellung jedes Kulturpfads ist noch in der Entwicklung. Auch wenn die Entwicklung bereits vorangeschritten ist, kann es jederzeit zu Änderung im Aussehen oder im Verhalten kommen.
+
+## Anforderungen
+
 - [x] Webseite für Desktop und Smartphone
 - [x] Es werden POI und die Route dargestellt
 - [x] es hat eine Kopfzeile mit Burger zur Auswahl an Funktionen
@@ -14,7 +20,7 @@ Die Kulturpfade sollten eine Landingpage haben, die die verfügbaren Kulturpfade
 - [ ] es soll möglich sein Dokumente als pdf herunterzuladen
 - [ ] die hinterlegten Bilder sollen in Form einer Dia-Show angezeigt werden können.
 
-Folgende Seiten stehen zur Verfügung
+## Folgende Seiten stehen zur Verfügung
 
 * https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t01
 * https://codeforcologne.github.io/kulturpfade/index.html?id=05315000-b03-t02
