@@ -1,4 +1,4 @@
-# Willkommen zum Projekt Kulturpfade!
+## Über das Projekt
 
 Die Kulturpfade Köln wurden Ende der 1970er Jahre entwickelt. Sie sollten das Bewusstsein für den Denkmalschutz im Köln der Nachkriegszeit wecken. Im Stadtbild waren sie durch Hinweistafeln repräsentiert, die zumeist an Gebäuden installiert wurden. Sie erzählten die bau- und siedlungsgeschichtlichen Aspekte des jeweiligen Bauwerks mit einem Überblick benachbarter Punkte des gleichen Kulturpfads.
 
