@@ -14,6 +14,14 @@ Im Bereich [Recherchen](https://github.com/codeforcologne/kulturpfade/wiki/Reche
 
 Zur Zeit stehen für jeden Kulturpfad eine Unterseite zur Verfügung. Die Auflistung erfolgt auf der Seite [Webseite](https://github.com/codeforcologne/kulturpfade/wiki/Webseite)
 
+## weitere Projekte
+
+Unter [weitere Projekte](https://github.com/codeforcologne/kulturpfade/wiki/Weitere-Projekte) finden sich Hinweise zu verwandten Projekten
+
+## Weitere Themenrouten
+
+Neben den Kulturpfade gibt es eine Reihe anderer Routen durch die Stadt. Ein Auflistung dieser Routen finden sich im Bereich [Weitere Themenrouten](https://github.com/codeforcologne/kulturpfade/wiki/Weitere-Themenrouten)
+
 ## Kontakt
 
 Wenn Dich diese Seite anspricht und Du hast Anmerkungen, dann schreib uns gerne per E-Mail an [OK Lab Köln <codeforcologne@gmail.com>](mailto:codeforcologne@gmail.com?subject=Mail%20from%20Kulturpfade). Du kannst mir gerne auch direkt schreiben an [Wolfram Eberius <eberius@gmail.com>](mailto:eberius@gmail.com?subject=Mail%20from%20Kulturpfade)
