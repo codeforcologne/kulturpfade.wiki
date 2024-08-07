@@ -33,9 +33,13 @@ Neben der eigentlichen Übersetzung und den Tools zur Darstellung, benötigt es 
 
 # Umsetzung
 
+## locales
+
+Die sprachrelevanten Dateien liegen im Verzeichnis locale. Sie erwarten ein Unterverzeichnis für den namespace 
+
 ## properties
 
-## locales
+## fragmente
 
 ## javascript
 
