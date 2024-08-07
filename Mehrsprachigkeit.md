@@ -36,7 +36,7 @@ Neben der eigentlichen Übersetzung und den Tools, um
 
 # Aussicht
 
-Mehrsprachigkeit läßt sich relativ gut mit Hilfe von KI Tools ermöglichen. Die entstehenden Texte reichen für die Nutzung im Internet meines Erachtens nach aus. Die Verwendung von übersetzungsgerechter Sprache hilft sehr bei der Übersetzung von Texten. Mit Hilfe von [ChatGPT](https://chatgpt.com) läßt sich jeder Text in übersetzungsgerechte Sprache transformieren. Perspektivisch eröffnet diese Vorgehen den Einsatz von Voice Text to Speech Transitionen. Neben dem eher kurzen Text können so auch längere Texte in verschiedenen Sprachen übertragen werden.
+Mehrsprachigkeit läßt sich relativ gut mit Hilfe von KI Tools ermöglichen. Die entstehenden Texte reichen für die Nutzung im Internet meines Erachtens nach aus. Die Verwendung von übersetzungsgerechter Sprache hilft sehr bei der Übersetzung von Texten. Mit Hilfe von [ChatGPT](https://chatgpt.com) läßt sich jeder Text in übersetzungsgerechte Sprache transformieren. Perspektivisch eröffnet diese Vorgehen den Einsatz von Voice-Text-to-Speech Transitionen. Neben dem eher kurzen Text in der WebApp eröffnet das die Option z.B. längere Texte in verschiedenen Sprachen auszugeben.
 
 # Übersetzungsgerechte Sprache
 
