@@ -1,5 +1,7 @@
 # Texte Lindenthal
 
+Die Texte sind in übersetzungsgerechter Sprache formuliert.
+
 ## Tour 5
 
 ### Tour 5, Punkt 1
