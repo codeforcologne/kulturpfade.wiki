@@ -17,12 +17,13 @@ In Gesprächen wurde verschiedentlich Interesse angemeldet auch Arabisch anzubie
 
 # Vorgehen
 
-Neben der eigentlichen Übersetzung und den Tools, um 
+Neben der eigentlichen Übersetzung und den Tools zur Darstellung, benötigt es ein Konzept zur Übersetzung und Prüfung der Übersetzung.
 
 1. Umwandeln des Textes in "übersetzungsgerechte Sprache"
 2. Übersetzen des Textes z.B. mit chatgpt
 3. Prüfen des Übersetzungsergebnisses gegen Google-Translate und Apple-Translate
 4. Gegenlesen durch Menschen mit der nötigen Sprachkompetenz
+5. Einfügen der Übersetzungen in die WebApp
 
 # Tools
 
