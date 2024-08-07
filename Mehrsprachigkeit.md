@@ -17,6 +17,8 @@ In Gesprächen wurde verschiedentlich Interesse angemeldet auch Arabisch anzubie
 
 # Vorgehen
 
+Neben der eigentlichen Übersetzung und den Tools, um 
+
 1. Umwandeln des Textes in "übersetzungsgerechte Sprache"
 2. Übersetzen des Textes z.B. mit chatgpt
 3. Prüfen des Übersetzungsergebnisses gegen Google-Translate und Apple-Translate
@@ -26,7 +28,7 @@ In Gesprächen wurde verschiedentlich Interesse angemeldet auch Arabisch anzubie
 
 [i18next](https://www.i18next.com/) ist eine Javascript Bibliothek, die es ermöglicht mehrsprachige javascriptbasierte Webseiten ohne Reload der Seite zu erstellen. In dieser Anwendung wird es einerseits für einzelne sprachliche Ausdrücke eingesetzt, aber auch zur Bestimmung von Text-Fragmenten, die in Abhängigkeit von der gewählten Sprache gezogen werden.
 
-
+[Marked Documentation](https://marked.js.org/) ist eine Javascript Bibliothek, die es ermöglicht in [MarkDown](https://www.markdownguide.org/) formatierte Daten in HTML umzuformatieren. Sie wird verwendet, um Fragmente, die in MarkDown formatiert sind, in der WebApplikation einzubinden.
 
 # Umsetzung
 
