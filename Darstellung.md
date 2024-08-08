@@ -21,4 +21,6 @@ Die Seite ‚Über das Projekt‘ beschreibt die Zusammenhänge. Hier ist es mö
 modale Dialoge
 --------------
 
-Die modalen Dialoge liegen als Markt-Down 
+Die modalen Dialoge liegen als Markt-Down Fragmente vor und werden mit Hilfe von [Marked Documentation](https://marked.js.org/) in html Code umgewandelt und per Javascript in den DOM-Tree eingefügt. Dadurch kann die vereinfachte Notation von MarkDown verwendet werden, aber auch die Anwendung in mehreren Sprachen dynamisch ohne reload der Seite zur Verfügung gestellt werden.
+
+
