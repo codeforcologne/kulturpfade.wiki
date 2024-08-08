@@ -1,9 +1,7 @@
 Darstellung
 ===========
 
-Die WebApp basiert auf [Bootleaf](https://github.com/bmcbride/bootleaf). Da das Template bereits etwas älter ist, habe ich es geforkt und die Bibliotheken aktualisiert: [weberius/bootleaf](https://github.com/weberius/bootleaf)
-
-Mit Start der WebApp wird der verbundene Kulturpfad angezeigt und die passenden Sehenswürdigkeiten.
+Die WebApp basiert auf [Bootleaf](https://github.com/bmcbride/bootleaf). Da das Template bereits etwas älter ist, habe ich es geforkt und die Bibliotheken aktualisiert: [weberius/bootleaf](https://github.com/weberius/bootleaf). Mit Start der WebApp wird der verbundene Kulturpfad angezeigt und die passenden Sehenswürdigkeiten. Durch Klick auf ein Icon werden Informationen zu den Sehenswürdigkeiten in einem modalen Dialog vorgeblendet.
 
 Features
 --------
@@ -19,3 +17,8 @@ Jedem Kulturpfad ist ein Text vorangestellt, der die Besonderheiten der Route be
 * Mit Aufruf der Seite werden alle Daten in den Browser übertragen. Die Verarbeitung erfolgt auf dem Smartphone. Es werden keine Daten über Personen, ihr Nutzungsverhalten oder ihre Position erhoben oder gespeichert.
 * Jeder Kulturpfad hat seine eigene Seite. Die Pfade des Bezirks können über den Menüpunkt ‚About/ Links‘ gefunden werden.
 Die Seite ‚Über das Projekt‘ beschreibt die Zusammenhänge. Hier ist es möglich Kontakt zum Entwicklungsteam aufzunehmen.
+
+modale Dialoge
+--------------
+
+Die modalen Dialoge liegen als Markt-Down 
